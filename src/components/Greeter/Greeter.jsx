@@ -1,17 +1,19 @@
 import { useState } from "react";
-import Greeting from "./Greeting";
-import NameChangeButton from "./NameChangeButton";
-import Card from "../Card";
-import CardSection from "../CardSection";
-import { names, getRandomName } from "../../stuff.js"
-
+import Greeting from "./Greeting.jsx";
+import NameChangeButton from "./NameChangeButton.jsx";
+import Card from "../Card.jsx";
+import CardSection from "../CardSection.jsx";
+import { names, getRandomName } from "../../stuff.js";
+import TaskContainer from "../TaskContainer.jsx";
+import TaskHeader from "../TaskHeader.jsx";
 
 const Container = () => {
     const [name, setName] = useState(getRandomName(names));
     const [nameChanged, setNameChanged] = useState(false);
 
     return (
-        <div className="border-[#cccccc] border-1 p-5 rounded-2xl w-4/5 m-auto my-5">
+        <TaskContainer>
+            <TaskHeader text="Задача 1" />
             <Greeting 
             name={name} 
             nameChanged={nameChanged} 
@@ -79,7 +81,7 @@ const Container = () => {
                     />
                 </Card>
             </CardSection>
-        </div>
+        </TaskContainer>
     );
 };
 
