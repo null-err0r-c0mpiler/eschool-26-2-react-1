@@ -14,6 +14,7 @@ import SelectInput from "../SelectInput";
 import GiftWrapSwitch from "./GiftWrapSwitch";
 import SendButton from "./SendButton";
 import { pickupAddresses, initialOrder } from "../../stuff";
+import Splitter from "../Splitter";
 
 
 const BookOrder = () => {
@@ -98,7 +99,7 @@ const BookOrder = () => {
                                     {
                                         book.type === 'paper' &&
                                         <div>
-                                            <hr className="border-gray-300" />
+                                            <Splitter />
                                             <BookCoverSwitch 
                                                 id={book.id}
                                                 bookCover={book.cover}
@@ -113,7 +114,7 @@ const BookOrder = () => {
                 }
             </CardSection>
             <DeliveryOptions deliveryMethod={order.delivery.method} onChange={(deliveryMethod) => patchDeliveryField('method', deliveryMethod)}>
-                <hr className="border-gray-300 mb-3"/>
+                <Splitter />
                 {
                     order.delivery.method === 'courier' ? (
                             <TextInput HtmlId="address" label="Адрес" value={order.delivery.courierAddress} onChange={(value) => patchDeliveryField('courierAddress', value)} />
@@ -123,12 +124,12 @@ const BookOrder = () => {
                 }
             </DeliveryOptions>
             <GiftSection isGift={order.delivery.isGift} onChange={(isGift) => patchDeliveryField('isGift', isGift)}>
-                <hr className="border-gray-300 mb-3"/>
+                <Splitter />
                 {
                     order.delivery.isGift &&
                         <div>
                             <GiftWrapSwitch giftWrap={order.delivery.giftWrap} onChange={(giftWrap) => patchDeliveryField('giftWrap', giftWrap)} />
-                            <hr className="border-gray-300 mb-3"/>
+                            <Splitter />
                             <TextInput HtmlId="gift_note" label="Текст подписи к открытке" value={order.delivery.giftNote} onChange={(value) => patchDeliveryField('giftNote', value)} />
                         </div>
                 }

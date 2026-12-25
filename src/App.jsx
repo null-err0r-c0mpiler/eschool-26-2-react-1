@@ -1,4 +1,5 @@
 import BookOrder from "./components/BookOrder/BookOrder";
+import CardFilter from "./components/CardFilter/CardFilter";
 import Container from "./components/Greeter/Greeter";
 import Header from "./components/Header";
 
@@ -8,6 +9,7 @@ const App = () => {
       <Header />
       <Container />
       <BookOrder />
+      <CardFilter />
     </div>
   );
 };
