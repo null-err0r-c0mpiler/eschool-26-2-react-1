@@ -2,6 +2,9 @@ import BookOrder from "./components/BookOrder/BookOrder";
 import CardFilter from "./components/CardFilter/CardFilter";
 import Container from "./components/Greeter/Greeter";
 import Header from "./components/Header";
+import Quotes from "./components/Quotes/Quotes";
+import Timer from "./components/Timer/Timer";
+
 
 const App = () => {
   return (
@@ -10,6 +13,8 @@ const App = () => {
       <Container />
       <BookOrder />
       <CardFilter />
+      <Timer />
+      <Quotes />
     </div>
   );
 };

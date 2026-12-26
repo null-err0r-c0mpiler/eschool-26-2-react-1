@@ -12,6 +12,7 @@ const Button = ({active = true, children, onClick}) => {
                 rounded-md 
                 disabled:bg-blue-300
                 disabled:cursor-default
+                min-w-fit
             "
             onClick={onClick}
             disabled={!active}

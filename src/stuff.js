@@ -24,9 +24,9 @@ const initialBooks = [
 ];
 
 const pickupAddresses = [
-    {id: 1, value: 'Перекопская, 3'},
-    {id: 2, value: 'Джанбровского, 1'},
-    {id: 3, value: 'Ленина, 23'},
+    {id: 1, value: 1, text: 'Перекопская, 3'},
+    {id: 2, value: 2, text: 'Джанбровского, 1'},
+    {id: 3, value: 3, text: 'Ленина, 23'},
 ];
 
 const initialOrder = {

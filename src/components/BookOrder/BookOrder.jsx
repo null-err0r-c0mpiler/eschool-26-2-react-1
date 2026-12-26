@@ -33,8 +33,6 @@ const BookOrder = () => {
 
             const updatedBook = { ...book, [field]: value };
 
-            console.log(updatedBook);
-
             if (field === 'type') {
                 if (value === 'ebook') {
                     const { cover, ...rest } = updatedBook;
